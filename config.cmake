@@ -5,7 +5,7 @@ set(PACKAGES
     utf8cpp
 )
 
-set(TARGETS
+set(DEPENDENCIES
     utf8cpp::utf8cpp
 )
 
